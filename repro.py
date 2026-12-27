@@ -57,6 +57,14 @@ CRAZYFLIE_CFG = ArticulationCfg(
 )
 
 
+def build(cfg, sim):
+    """Construct the object a config describes, on main and on v3.1.0."""
+    try:
+        return instantiate(cfg, sim)  # main: assets and scenes take the simulation context
+    except TypeError:
+        return instantiate(cfg)  # v3.1.0
+
+
 def main():
     physics = NewtonCfg(solver_cfg=MJWarpSolverCfg(), num_substeps=args_cli.num_substeps)
     sim_cfg = sim_utils.SimulationCfg(device=args_cli.sim_device, dt=DT, gravity=(0.0, 0.0, -GRAVITY), physics=physics)
@@ -66,8 +74,8 @@ def main():
     with launch_simulation(SimpleNamespace(sim=sim_cfg, scene=scene_cfg), args_cli):
         sim = SimulationContext(sim_cfg)
         sim_utils.create_prim("/World/Origin1", "Xform", translation=(0.0, 0.0, 0.0))
-        robot = instantiate(CRAZYFLIE_CFG)
-        _scene = instantiate(scene_cfg)
+        robot = build(CRAZYFLIE_CFG, sim)
+        _scene = build(scene_cfg, sim)
         sim.reset()
         robot.update(DT)
 
