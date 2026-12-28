@@ -1,0 +1,145 @@
+label: main
+date: 2026-12-27T21:38:48Z
+isaac lab commit: b417cecc7e0158b4cf1d85f021547ceaef2237a5
+repro commit: 2ecb06ca15bd7b9a6f75b87c8e061f9465849805
+gpu: NVIDIA GeForce RTX 5090, 595.112.07
+
+## roll_sub1 (repro.py --scenario roll --num_substeps 1) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=1 integrator=euler forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.7194, -0.6946, -0.0001]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.8510, 1.0 s: 2.8228, 2.0 s: 2.8510, 5.0 s: 2.8288
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.00093 1/s, time constant none
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1265e-05 kg m^2, time constant inf s
+[REPRO] finished
+
+## roll_sub2 (repro.py --scenario roll --num_substeps 2) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=2 integrator=euler forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.719, -0.695, -0.0001]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.7619, 1.0 s: 2.1492, 2.0 s: 1.1928, 5.0 s: 0.1905
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.59319 1/s, time constant 1.686 s
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1266e-05 kg m^2, time constant 1.652 s
+[REPRO] finished
+
+## roll_sub4 (repro.py --scenario roll --num_substeps 4) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=4 integrator=euler forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.7188, -0.6952, -0.0002]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.7209, 1.0 s: 1.8767, 2.0 s: 0.7683, 5.0 s: 0.0536
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.89538 1/s, time constant 1.117 s
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1266e-05 kg m^2, time constant 1.101 s
+[REPRO] finished
+
+## roll_sub8 (repro.py --scenario roll --num_substeps 8) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=8 integrator=euler forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.7188, -0.6953, -0.0002]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.7012, 1.0 s: 1.7538, 2.0 s: 0.6166, 5.0 s: 0.0310
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -1.04688 1/s, time constant 0.955 s
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1266e-05 kg m^2, time constant 0.944 s
+[REPRO] finished
+
+## yaw_sub1 (repro.py --scenario yaw --num_substeps 1) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=yaw num_substeps=1 integrator=euler forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.0, 0.0, 1.0]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.8239, 1.0 s: 2.8239, 2.0 s: 2.8239, 5.0 s: 2.8239
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) +0.00000 1/s, time constant none
+[REPRO] finished
+
+## yaw_sub4 (repro.py --scenario yaw --num_substeps 4) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=yaw num_substeps=4 integrator=euler forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.0, -0.0, 1.0]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.8239, 1.0 s: 2.8239, 2.0 s: 2.8239, 5.0 s: 2.8239
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.00000 1/s, time constant none
+[REPRO] finished
+
+## roll_sub4_rk4 (repro.py --scenario roll --num_substeps 4 --integrator rk4) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=4 integrator=rk4 forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.7187, -0.6953, -0.0002]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.6820, 1.0 s: 1.6390, 2.0 s: 0.4947, 5.0 s: 0.0157
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -1.19788 1/s, time constant 0.835 s
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1266e-05 kg m^2, time constant 1.101 s
+[REPRO] finished
+
+## roll_sub4_implicitfast (repro.py --scenario roll --num_substeps 4 --integrator implicitfast) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=4 integrator=implicitfast forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.7188, -0.6952, -0.0002]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.7209, 1.0 s: 1.8767, 2.0 s: 0.7683, 5.0 s: 0.0536
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.89538 1/s, time constant 1.117 s
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1266e-05 kg m^2, time constant 1.101 s
+[REPRO] finished
+
+## roll_sub4_cpu (repro.py --scenario roll --num_substeps 4 --sim_device cpu) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=4 integrator=euler forces=wrench composer
+[REPRO]   rotation axis after the push (base frame) [-0.7188, -0.6952, -0.0002]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.7209, 1.0 s: 1.8767, 2.0 s: 0.7684, 5.0 s: 0.0618
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.89630 1/s, time constant 1.116 s
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1266e-05 kg m^2, time constant 1.101 s
+[REPRO] finished
+
+## roll_sub1_per_substep (repro.py --scenario roll --num_substeps 1 --per_substep) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=1 integrator=euler forces=state-force callback, per substep
+[REPRO]   rotation axis after the push (base frame) [-0.7194, -0.6946, -0.0001]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.8510, 1.0 s: 2.8228, 2.0 s: 2.8510, 5.0 s: 2.8288
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.00093 1/s, time constant none
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1265e-05 kg m^2, time constant inf s
+[REPRO] finished
+
+## roll_sub4_per_substep (repro.py --scenario roll --num_substeps 4 --per_substep) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=4 integrator=euler forces=state-force callback, per substep
+[REPRO]   rotation axis after the push (base frame) [-0.7194, -0.6946, -0.0001]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.8509, 1.0 s: 2.8219, 2.0 s: 2.8498, 5.0 s: 2.8243
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.00108 1/s, time constant none
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1265e-05 kg m^2, time constant 1.101 s
+[REPRO] finished
+
+## roll_sub8_per_substep (repro.py --scenario roll --num_substeps 8 --per_substep) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=roll num_substeps=8 integrator=euler forces=state-force callback, per substep
+[REPRO]   rotation axis after the push (base frame) [-0.7194, -0.6946, -0.0001]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.8509, 1.0 s: 2.8218, 2.0 s: 2.8496, 5.0 s: 2.8234
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.00119 1/s, time constant none
+[REPRO]   estimate for the wrench composer path: inertia about the rotation axis 2.1265e-05 kg m^2, time constant 0.944 s
+[REPRO] finished
+
+## yaw_sub4_per_substep (repro.py --scenario yaw --num_substeps 4 --per_substep) exit status 0
+[REPRO] bodies ['body', 'm1_prop', 'm2_prop', 'm3_prop', 'm4_prop'], propellers ['m1_prop', 'm2_prop', 'm3_prop', 'm4_prop']
+[REPRO] total mass 0.028200 kg, hover force per propeller 0.069161 N
+[REPRO] principal inertias about the centre of mass [2.0906266288149005e-05, 2.1650267203247302e-05, 3.608440032267044e-05] kg m^2, propellers 18.617 mm above the centre of mass
+[REPRO] scenario=yaw num_substeps=4 integrator=euler forces=state-force callback, per substep
+[REPRO]   rotation axis after the push (base frame) [0.0, -0.0, 1.0]
+[REPRO]   rotation rate [rad/s] at t = 0.6 s: 2.8239, 1.0 s: 2.8239, 2.0 s: 2.8239, 5.0 s: 2.8239
+[REPRO]   decay between 0.6 s and 3.0 s: rate of change of ln(rate) -0.00000 1/s, time constant none
+[REPRO] finished
