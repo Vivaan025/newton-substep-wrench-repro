@@ -1,0 +1,32 @@
+isaac lab commit, new: 0c2ebfce9ec48f24a1797a23d5ac87a6aa327b24
+isaac lab commit, base: 0c2ebfce9 with articulation.py and kernels.py of b417cecc7e0158b4cf1d85f021547ceaef2237a5
+command: uv run python bench.py --num_substeps N
+gpu: NVIDIA GeForce RTX 5090, 595.112.07
+
+## base_sub1
+[BENCH] num_envs=4096 num_substeps=1 device=cuda:0 wrench=body-frame, wrench composer warmup=300 blocks=6x500 steps
+[BENCH]   step time [ms] per block: [0.1938, 0.1945, 0.195, 0.1946, 0.1946, 0.1946]
+[BENCH]   step time [ms]: median 0.1946, min 0.1938, max 0.1950
+[BENCH]   root height [m] at the end: min -0.5113, max 0.4997
+[BENCH] finished
+
+## new_sub1
+[BENCH] num_envs=4096 num_substeps=1 device=cuda:0 wrench=body-frame, wrench composer warmup=300 blocks=6x500 steps
+[BENCH]   step time [ms] per block: [0.1938, 0.1945, 0.1946, 0.1946, 0.1946, 0.1947]
+[BENCH]   step time [ms]: median 0.1946, min 0.1938, max 0.1947
+[BENCH]   root height [m] at the end: min -0.5113, max 0.4997
+[BENCH] finished
+
+## base_sub4
+[BENCH] num_envs=4096 num_substeps=4 device=cuda:0 wrench=body-frame, wrench composer warmup=300 blocks=6x500 steps
+[BENCH]   step time [ms] per block: [0.7227, 0.7226, 0.7226, 0.7226, 0.7226, 0.723]
+[BENCH]   step time [ms]: median 0.7226, min 0.7226, max 0.7230
+[BENCH]   root height [m] at the end: min 0.4996, max 0.4997
+[BENCH] finished
+
+## new_sub4
+[BENCH] num_envs=4096 num_substeps=4 device=cuda:0 wrench=body-frame, wrench composer warmup=300 blocks=6x500 steps
+[BENCH]   step time [ms] per block: [0.7255, 0.7257, 0.7256, 0.7256, 0.726, 0.7257]
+[BENCH]   step time [ms]: median 0.7257, min 0.7255, max 0.7260
+[BENCH]   root height [m] at the end: min 0.2821, max 0.4997
+[BENCH] finished
